@@ -1,0 +1,2 @@
+# altern.uz
+kottej loyihalari
